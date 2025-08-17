@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mani Hardware & Electricals</title>
+    <!-- Load Tailwind CSS from CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Define a custom keyframe animation for a slow spin */
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        /* Apply the custom animation */
+        .animate-spin-slow {
+            animation: spin-slow 10s linear infinite;
+        }
+
+        /* Define a custom keyframe animation for a pulse effect */
+        @keyframes pulse {
+            0%, 100% { opacity: 0.1; }
+            50% { opacity: 0.2; }
+        }
+        /* Apply the custom animation */
+        .animate-pulse {
+            animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        /* Set smooth scrolling behavior for internal links */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Set font family for the entire body */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-800 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-emerald-500 rounded-md transition-colors duration-300 hover:text-emerald-300">
+                Mani Hardware
+            </a>
+            <div class="hidden md:flex space-x-4">
+                <a href="#products" class="text-gray-300 hover:text-emerald-500 px-3 py-2 rounded-md">Products</a>
+                <a href="#about" class="text-gray-300 hover:text-emerald-500 px-3 py-2 rounded-md">About Us</a>
+                <a href="#contact" class="text-gray-300 hover:text-emerald-500 px-3 py-2 rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-gray-900 to-gray-800 text-white text-center py-20 px-4 relative overflow-hidden">
+            <div class="absolute inset-0 z-0 opacity-10 animate-pulse">
+                <div class="w-1/2 h-full bg-emerald-500 blur-3xl rounded-full absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2"></div>
+                <div class="w-1/2 h-full bg-emerald-500 blur-3xl rounded-full absolute bottom-0 right-0 translate-x-1/2 translate-y-1/2"></div>
+            </div>
+            <div class="max-w-4xl mx-auto relative z-10">
+                <!-- Sparkle SVG Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkle mx-auto text-emerald-300 mb-4 animate-spin-slow"><path d="M4 21a2 2 0 0 1-1.41-3.41l5.82-5.83a2 2 0 0 0 0-2.82L2.59 6.41a2 2 0 0 1 1.41-3.41h.01a2 2 0 0 1 1.41.59l5.83 5.82a2 2 0 0 0 2.82 0l5.83-5.82a2 2 0 0 1 1.41-.59h.01a2 2 0 0 1 1.41 3.41l-5.82 5.83a2 2 0 0 0 0 2.82l5.82 5.83a2 2 0 0 1-1.41 3.41h-.01a2 2 0 0 1-1.41-.59l-5.83-5.82a2 2 0 0 0-2.82 0l-5.83 5.82a2 2 0 0 1-1.41.59Z"></path></svg>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    Quality Hardware for Every Home.
+                </h1>
+                <p class="text-lg sm:text-xl font-light mb-8 text-gray-400">
+                    Mani Hardware & Electricals is your trusted source for quality tools, components, and expert advice.
+                </p>
+                <a href="#products" class="inline-block bg-emerald-500 text-gray-900 font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-emerald-400 transition-colors duration-300 transform hover:scale-105">
+                    Explore Products
+                </a>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-100 mb-4">
+                    Our Products
+                </h2>
+                <p class="text-center text-gray-400 mb-12 max-w-2xl mx-auto">
+                    Browse our complete range of hardware and electrical products.
+                </p>
+
+                <!-- Search Bar -->
+                <div class="mb-8 max-w-lg mx-auto relative">
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Search for a product..."
+                        class="w-full pl-10 pr-4 py-3 rounded-full bg-gray-800 text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 border border-gray-700"
+                    />
+                    <!-- Search SVG Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </div>
+
+                <!-- Product Grid Container -->
+                <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <!-- Products will be injected here by JavaScript -->
+                </div>
+
+                <!-- No Products Found Message -->
+                <p id="no-results-message" class="text-center text-gray-400 mt-8 hidden">
+                    No products found.
+                </p>
+            </div>
+        </section>
+
+        <!-- Meet the Owner Section -->
+        <section id="owner" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-800">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-100 mb-4">Meet the Owner</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Hello, I'm Mani, the owner of Mani Hardware & Electricals. For over two decades, I've had the privilege of serving this community. My passion is helping people find the right tools for the job and ensuring every customer leaves with confidence. We're not just a store; we're your partner in every project.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        I look forward to welcoming you to our shop.
+                    </p>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="w-64 h-64 rounded-full overflow-hidden border-4 border-emerald-500 shadow-2xl">
+                        <img src="https://placehold.co/600x600/374151/F9FAFB?text=Owner+Photo" alt="Photo of the shop owner, Mani" class="w-full h-full object-cover" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-100 mb-4">Our Shop</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Mani Hardware & Electricals has been a cornerstone of our community for many years. We take pride in our well-stocked aisles and our commitment to providing durable, high-quality hardware and electrical supplies.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Step inside and discover a wide range of products, from essential tools to specialized components. We are here to help you get the job done right.
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/374151/F9FAFB?text=The+Shop+Front" alt="The front of the shop" class="rounded-lg shadow-xl w-full" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Contact Section -->
+        <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-800">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-100 mb-4">
+                        Visit Us
+                    </h2>
+                    <p class="text-gray-400 mb-8">
+                        We're here to help you with your next project. Come say hello or give us a call!
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Contact Info -->
+                    <div class="bg-gray-900 p-8 rounded-lg shadow-lg border border-gray-700 flex flex-col justify-center items-center text-center">
+                        <div class="flex items-center mb-4">
+                            <!-- MapPin SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin text-emerald-500 mr-3"><path d="M12 18V6M12 6C16.9706 6 21 10.0294 21 15C21 19.9706 16.9706 24 12 24C7.02944 24 3 19.9706 3 15C3 10.0294 7.02944 6 12 6Z"/><path d="M12 2C16.4183 2 20 5.58172 20 10C20 14.4183 16.4183 18 12 18C7.58172 18 4 14.4183 4 10C4 5.58172 7.58172 2 12 2Z"/></svg>
+                            <p class="text-lg font-medium text-gray-300">123 Main Street, Townsville, MA 12345</p>
+                        </div>
+                        <div class="flex items-center">
+                            <!-- Mail SVG Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail text-emerald-500 mr-3"><path d="M4 17h16M4 7h16M8 12h8"/></svg>
+                            <p class="text-lg font-medium text-gray-300">info@manihardware.com</p>
+                        </div>
+                    </div>
+                    <!-- Google Map Embed -->
+                    <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden border border-gray-700">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31065.922055620958!2d-77.0366113!3d38.897957!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7c6c49c7b9c9f%3A0x8f2d5f8c6f3d9b8d!2sThe%20White%20House!5e0!3m2!1sen!2sus!4v1625064547844!5m2!1sen!2sus"
+                            width="100%"
+                            height="350"
+                            style="border: 0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            aria-label="Google Map location of the shop"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 px-4 text-center">
+        <p>&copy; 2024 Mani Hardware & Electricals. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for dynamic functionality -->
+    <script>
+        // Mock product data
+        const allProducts = [
+            { name: 'Standard Screwdriver', price: '₹120', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Screwdriver' },
+            { name: '100W LED Bulb', price: '₹350', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Bulb' },
+            { name: 'Adjustable Wrench', price: '₹480', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Wrench' },
+            { name: 'PVC Pipe (1-inch)', price: '₹250', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Pipe' },
+            { name: 'Drill Machine', price: '₹2500', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Drill' },
+            { name: 'Electrical Tape', price: '₹50', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Tape' },
+            { name: 'Nail Set', price: '₹90', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Nails' },
+            { name: 'Hinges (pair)', price: '₹150', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Hinges' },
+            { name: 'Hammer', price: '₹300', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Hammer' },
+            { name: 'Wire Stripper', price: '₹220', img: 'https://placehold.co/200x200/374151/F9FAFB?text=Stripper' },
+        ];
+
+        // Get DOM elements
+        const searchInput = document.getElementById('search-input');
+        const productGrid = document.getElementById('product-grid');
+        const noResultsMessage = document.getElementById('no-results-message');
+
+        // Function to render products
+        function renderProducts(products) {
+            productGrid.innerHTML = ''; // Clear the grid
+            if (products.length === 0) {
+                noResultsMessage.classList.remove('hidden');
+            } else {
+                noResultsMessage.classList.add('hidden');
+                products.forEach(product => {
+                    const productDiv = document.createElement('div');
+                    productDiv.className = 'bg-gray-800 p-6 rounded-lg shadow-lg text-center transition-all transform hover:scale-105 duration-300 border border-gray-700 hover:border-emerald-500';
+                    productDiv.innerHTML = `
+                        <img src="${product.img}" alt="${product.name}" class="w-full h-48 object-cover rounded-md mb-4" />
+                        <h3 class="text-lg font-semibold text-gray-100 mb-2">${product.name}</h3>
+                        <p class="text-xl font-bold text-emerald-500">${product.price}</p>
+                    `;
+                    productGrid.appendChild(productDiv);
+                });
+            }
+        }
+
+        // Function to filter and render products based on search input
+        function filterAndRenderProducts() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const filteredProducts = allProducts.filter(product =>
+                product.name.toLowerCase().includes(searchTerm)
+            );
+            renderProducts(filteredProducts);
+        }
+
+        // Initial render of all products
+        renderProducts(allProducts);
+
+        // Add event listener to search input
+        searchInput.addEventListener('input', filterAndRenderProducts);
+    </script>
+</body>
+</html>
